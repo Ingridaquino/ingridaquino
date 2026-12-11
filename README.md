@@ -29,7 +29,7 @@ const ingrid = {
 | Projeto | Sobre |
 | :-- | :-- |
 | 🧩 **[Puzzlebook](https://ia-puzzlebook.netlify.app/)** | Storybook autoral em que cada componente vira um quebra-cabeça: o código é dividido em peças (props, eventos, v-model, slots), e tirar uma delas muda o componente na hora, com a explicação do porquê. São 20 componentes em Vue 3, com equivalentes em React e Angular. |
-| 💜 **[Portfólio IA](https://mylio.netlify.app/)** | Meu portfólio em Vue 3 + TypeScript, com a minha trajetória contada em arcos de anime. |
+| 💜 **[Portfólio IA](https://ia-dev.netlify.app/)** | Meu portfólio em Vue 3 + TypeScript, com a minha trajetória contada em arcos de anime. |
 | 🏭 **[JactoFlow](https://jactoflow.netlify.app/login)** | Gestão de solicitações e pedidos industriais. Projeto Integrador da UNIVESP, feito em equipe. |
 | 🤖 **[Escritório dos Agentes](https://agentes-subagentes.netlify.app/)** | Experimentos com agentes e subagentes de IA. |
 
