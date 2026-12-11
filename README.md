@@ -63,14 +63,7 @@ const ingrid = {
 <img src="https://img.shields.io/badge/GitHub_Copilot-16151c?style=for-the-badge&logo=githubcopilot&logoColor=a855f7" />
 <img src="https://img.shields.io/badge/Figma-16151c?style=for-the-badge&logo=figma&logoColor=F24E1E" />
 
-### 📊 Status da personagem
 
-<div align="center">
-  <a href="https://github.com/Ingridaquino">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=ingridaquino&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=16151c&title_color=a855f7&icon_color=4ade80&text_color=c9c8d4&custom_title=Status%20%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9" alt="Estatísticas do GitHub da Ingrid" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ingridaquino&layout=compact&langs_count=7&hide_border=true&bg_color=16151c&title_color=a855f7&text_color=c9c8d4&custom_title=Linguagens" alt="Linguagens mais usadas" />
-  </a>
-</div>
 
 ### 📬 Nova missão disponível
 
